@@ -8,4 +8,4 @@ If you encounter an error that a function is missing, it might be a missing depe
 
        source("https://raw.githubusercontent.com/vertesy/TheCorvinas/master/R/CodeAndRoll.R")
 
-## toClipboard() function is OS X specific, this and the utilizing RoxygenReady.MemoryToClipboard.singleFunction() functions are not expected to work on other environments.
+### toClipboard() function is OS X specific, this and the utilizing RoxygenReady.MemoryToClipboard.singleFunction() functions are not expected to work on other environments.
